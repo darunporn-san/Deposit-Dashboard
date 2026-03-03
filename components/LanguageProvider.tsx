@@ -6,6 +6,12 @@ import th from "@/locales/th.json";
 
 type LocaleKey = "en" | "th";
 
+type I18nContextType = {
+  locale: LocaleKey;
+  setLocale: (l: LocaleKey) => void;
+  t: (key: string) => string;
+};
+
 const locales: Record<LocaleKey, Record<string, string>> = {
   en,
   th,
@@ -13,9 +19,9 @@ const locales: Record<LocaleKey, Record<string, string>> = {
 
 const defaultLocale: LocaleKey = "th";
 
-const I18nContext = createContext({
+const I18nContext = createContext<I18nContextType>({
   locale: defaultLocale,
-  setLocale: (l: LocaleKey) => {},
+  setLocale: (() => {}) as (l: LocaleKey) => void,
   t: (key: string) => key,
 });
 
