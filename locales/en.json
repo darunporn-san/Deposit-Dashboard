@@ -1,0 +1,34 @@
+{
+  "depositDashboard": "Deposit Dashboard",
+  "home": "Home",
+  "allocation": "Allocation",
+  "manageBanks": "Manage Banks",
+  "totalAmount": "Total Amount to Allocate (฿)",
+  "calculate": "Calculate",
+  "clear": "Clear",
+  "expectedAnnualInterest": "Expected Annual Interest:",
+  "yourExistingAccounts": "Your Existing Accounts",
+  "selectBanksHelper": "Select banks you already have and enter current balances (optional).",
+  "annualInterest": "Annual Interest:",
+  "tierLabel": "Tier:",
+  "bankName": "Bank Name",
+  "rateType": "Rate Type",
+  "flatRate": "Flat Rate",
+  "tieredRate": "Tiered Rate",
+  "addNewBank": "Add New Bank",
+  "existingBanks": "Existing Banks",
+  "addTier": "Add Tier",
+  "addBank": "Add Bank",
+  "updateBank": "Update Bank",
+  "cancelEdit": "Cancel Edit",
+  "clearConfirm": "Clear calculator?",
+  "enterBankName": "Enter bank name"
+  ,
+  "noWithholdingTaxNote": "Note: withholding tax (15%) is NOT applied to the interest shown."
+  ,
+  "applyAllocation": "Apply Allocation",
+  "appliedAllocationsMessage": "Applied allocation: {count} deposits added to Dashboard.",
+  "dashboardDescription": "Track your savings: add or edit deposits to calculate current balance and projected annual interest."
+  ,
+  "rebalanceLabel": "Rebalance existing funds (allow reallocating all your current deposits)"
+}

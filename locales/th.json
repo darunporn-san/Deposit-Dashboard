@@ -1,0 +1,34 @@
+{
+  "depositDashboard": "แดชบอร์ดการฝาก",
+  "home": "หน้าแรก",
+  "allocation": "การแบ่งฝาก",
+  "manageBanks": "จัดการธนาคาร",
+  "totalAmount": "จำนวนเงินรวมที่ต้องการแบ่ง (฿)",
+  "calculate": "คำนวณ",
+  "clear": "ล้าง",
+  "expectedAnnualInterest": "ดอกเบี้ยต่อปีที่คาดหวัง:",
+  "yourExistingAccounts": "บัญชีที่มีอยู่ของคุณ",
+  "selectBanksHelper": "เลือกธนาคารที่คุณมีและใส่ยอดคงเหลือ (ไม่บังคับ)",
+  "annualInterest": "ดอกเบี้ยต่อปี:",
+  "tierLabel": "ขั้นบันได:",
+  "bankName": "ชื่อธนาคาร",
+  "rateType": "ชนิดอัตราดอกเบี้ย",
+  "flatRate": "อัตราคงที่",
+  "tieredRate": "ขั้นบันได",
+  "addNewBank": "เพิ่มธนาคารใหม่",
+  "existingBanks": "ธนาคารที่มีอยู่",
+  "addTier": "เพิ่มชั้น",
+  "addBank": "เพิ่มธนาคาร",
+  "updateBank": "อัปเดตธนาคาร",
+  "cancelEdit": "ยกเลิกการแก้ไข",
+  "clearConfirm": "ล้างเครื่องมือคำนวณ?",
+  "enterBankName": "ใส่ชื่อธนาคาร"
+  ,
+  "noWithholdingTaxNote": "หมายเหตุ: ยังไม่มีการหักภาษี ณ ที่จ่าย 15% ของดอกเบี้ยที่แสดง"
+  ,
+  "applyAllocation": "ใช้งานการแบ่งฝาก",
+  "appliedAllocationsMessage": "นำไปใช้เรียบร้อย: เพิ่ม {count} รายการใน Dashboard",
+  "dashboardDescription": "ติดตามเงินออมของคุณ: เพิ่มหรือแก้ไขรายการฝากเพื่อคำนวณยอดรวมปัจจุบันและดอกเบี้ยต่อปีที่คาดการณ์ไว้."
+  ,
+  "rebalanceLabel": "จัดสมดุลเงินทั้งหมด (อนุญาตให้จัดสรรเงินฝากทั้งหมดใหม่)"
+}
